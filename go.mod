@@ -3,7 +3,7 @@ module github.com/michielvha/crossplane-docs
 go 1.26.10
 
 require (
-	github.com/alecthomas/chroma/v3 v3.1.0
+	github.com/alecthomas/chroma/v3 v3.1.1
 	github.com/spf13/cobra v1.10.2
 	golang.org/x/net v0.65.0
 	gopkg.in/yaml.v3 v3.0.1
